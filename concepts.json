@@ -1,0 +1,110 @@
+{
+  "varieties": [
+    {
+      "name": "Earth & Adventure",
+      "description": "Warm, grounded aesthetic celebrating global exploration with earthy brown tones",
+      "posts": [
+        {
+          "id": 1,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "50+",
+            "label": "DESTINATIONS",
+            "subtext": "Curated experiences across 6 continents"
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 2,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "Yash Travels turned our dream trip to Japan into reality. Every detail was perfect!",
+            "author": "Priya Sharma",
+            "title": "Adventure Seeker"
+          },
+          "ratio": "4:5"
+        },
+        {
+          "id": 3,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "YOUR JOURNEY, OUR EXPERTISE",
+            "bullets": [
+              "Personalized itineraries crafted just for you",
+              "24/7 local support wherever you travel",
+              "Handpicked stays & authentic experiences"
+            ]
+          },
+          "ratio": "1:1"
+        }
+      ]
+    },
+    {
+      "name": "Luxe & Wanderlust",
+      "description": "Sophisticated luxury travel aesthetic with refined typography and premium feel",
+      "posts": [
+        {
+          "id": 4,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "12,000+",
+            "label": "HAPPY TRAVELERS",
+            "subtext": "Memories made, stories shared, dreams fulfilled"
+          },
+          "ratio": "4:5"
+        },
+        {
+          "id": 5,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "The safari they planned exceeded every expectation. Truly once-in-a-lifetime.",
+            "author": "Marcus & Elena",
+            "title": "Wildlife Enthusiasts"
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 6,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "DISCOVER THE EXTRAORDINARY",
+            "bullets": [
+              "Exclusive access to hidden gems & local secrets",
+              "Seamless logistics from takeoff to touchdown",
+              "Sustainable travel that respects our planet"
+            ]
+          },
+          "ratio": "4:5"
+        }
+      ]
+    },
+    {
+      "name": "Bold & Boundless",
+      "description": "Confident, adventurous spirit with strong contrasts and dynamic energy",
+      "posts": [
+        {
+          "id": 7,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "15",
+            "label": "YEARS OF WANDERLUST",
+            "subtext": "Crafting unforgettable journeys since 2011"
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 8,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "From booking to boarding, Yash Travels made everything effortless. Can't wait for our next trip!",
+            "author": "The Chen Family",
+            "title": "Frequent Flyers"
+          },
+          "ratio": "4:5"
+        }
+      ]
+    }
+  ],
+  "clientSlug": "yash-travel-chronicles",
+  "createdAt": "2026-03-22T17:25:00Z"
+}
